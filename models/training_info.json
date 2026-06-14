@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-06-14T01:31:17.133905",
+  "git_hash": "f53ae3e2",
+  "duration_seconds": 243.3017771244049,
+  "data": {
+    "final_mods": 19777,
+    "modpacks": 16402,
+    "pack_mod_links": 1362224,
+    "unique_mod_pairs": 4507811
+  },
+  "matrix": {
+    "shape": [
+      19777,
+      16402
+    ],
+    "nnz": 1362224
+  },
+  "embeddings": {
+    "mean_similarity": 0.07542970776557922,
+    "max_similarity": 0.9790247082710266,
+    "embedding_dim": 384,
+    "num_embeddings": 19777,
+    "mean_norm": 1.0,
+    "has_nan": false,
+    "has_inf": false
+  },
+  "als": {
+    "factors": 64,
+    "iterations": 35,
+    "regularization": 0.08,
+    "matrix_shape": [
+      19777,
+      16402
+    ],
+    "matrix_nnz": 1362224,
+    "density": 0.004199439282692918,
+    "device": "cuda",
+    "gpu_enabled": false
+  },
+  "graph": {
+    "anchor_mods": 665,
+    "addon_relationships": 13506,
+    "modsWith_competitors": 130
+  },
+  "llm_enabled": true
+}
